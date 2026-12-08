@@ -1,0 +1,22 @@
+[project]
+name = "model-lustly"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "natsort>=8.4.0",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+    "tqdm>=4.70.1",
+    "ultralytics>=8.4.230",
+    "yolo>=0.3.1",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "opencv-stubs>=0.1.3",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
